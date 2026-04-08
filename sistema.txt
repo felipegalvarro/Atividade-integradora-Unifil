@@ -1,3 +1,4 @@
 Sistema acadêmico
 Cadastro de alunos
 Cadastro de disciplinas
+Cadastro de professores
